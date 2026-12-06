@@ -179,6 +179,24 @@
         "gitCommit": "d25d98f9d3279be93b106149b16fbcc735686522",
         "workingTreeModified": false
       }
+    },
+    {
+      "target": "SOUND_SMOKE",
+      "variant": "Sound ESP32-S3 N16R8",
+      "version": "0.5.4",
+      "channel": "test",
+      "url": "https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/SOUND_SMOKE_0_5_4.rcul-firmware.json",
+      "notes": "",
+      "sourceReference": {
+        "project": "Waveshare_RCUL",
+        "kind": "current-avm-project-reference",
+        "matchesCompiledBinaryVerified": false,
+        "version": "0.5.4",
+        "state": "STABLE",
+        "workPoint": "",
+        "gitCommit": "ae1250555079bd07af408bf0f52028a22f8634f3",
+        "workingTreeModified": true
+      }
     }
   ]
 }
