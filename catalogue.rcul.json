@@ -251,6 +251,24 @@
         "gitCommit": "4e42b9ac8f8efc0f427ff4c36cb303bc084b285e",
         "workingTreeModified": false
       }
+    },
+    {
+      "target": "SOUND_SMOKE",
+      "variant": "Sound ESP32-S3 N16R8",
+      "version": "3.4.6",
+      "channel": "test",
+      "url": "https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/SOUND_SMOKE_3_4_6.rcul-firmware.json",
+      "notes": "",
+      "sourceReference": {
+        "project": "Sound_Smoke_S3_V3",
+        "kind": "current-avm-project-reference",
+        "matchesCompiledBinaryVerified": false,
+        "version": "3.4.6",
+        "state": "STABLE",
+        "workPoint": "",
+        "gitCommit": "4c5076732ffc3cce6ec87f504d1eb75f5a3e2aa9",
+        "workingTreeModified": true
+      }
     }
   ]
 }
