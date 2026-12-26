@@ -305,6 +305,24 @@
         "gitCommit": "45cb7e6382c804442bbbef95e6fad0e3d1c34006",
         "workingTreeModified": true
       }
+    },
+    {
+      "target": "SOUND_SMOKE",
+      "variant": "Sound ESP32-S3 N16R8",
+      "version": "3.4.8",
+      "channel": "test",
+      "url": "https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/SOUND_SMOKE_3_4_8.rcul-firmware.json",
+      "notes": "Sound & Smoke 3.4.6 — WORK MultiRPM-22-USB-Bootloader\n- Ajout de la commande MiniCli2 BOOTLOADER pour la programmation en USB-OTG.\n- Gestion du basculement TinyUSB vers le bootloader ROM.\n- Ajout de la capacité soundUsbBootloader dans l’export JSON.\n- Compatibilité avec RCUL Studio v0.125 et Hardware CDC/JTAG.\n- Conservation de l’audio USB, des réglages NVS et des données SD.\n- Compilation complète et validation sur carte à effectuer.",
+      "sourceReference": {
+        "project": "Sound_Smoke_S3_V3",
+        "kind": "current-avm-project-reference",
+        "matchesCompiledBinaryVerified": false,
+        "version": "3.4.8",
+        "state": "STABLE",
+        "workPoint": "",
+        "gitCommit": "ce2b229bf41680c96f8911b15c7dd1ee08f828b9",
+        "workingTreeModified": true
+      }
     }
   ]
 }
