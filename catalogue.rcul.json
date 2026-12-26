@@ -287,6 +287,24 @@
         "gitCommit": "083ced84917bae240b0773144aa2ee95e5434007",
         "workingTreeModified": true
       }
+    },
+    {
+      "target": "SOUND_SMOKE",
+      "variant": "Sound ESP32-S3 N16R8",
+      "version": "3.4.7",
+      "channel": "test",
+      "url": "https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/SOUND_SMOKE_3_4_7.rcul-firmware.json",
+      "notes": "- Stéréo monomoteur et bimoteur, avec décorrélation.\n- Spatialisation stéréo de tous les effets sonores.\n- Intégration USB Audio avec console série simultanée.\n- Correction des arrêts moteur intempestifs.\n- Optimisation RAM interne et PSRAM.\n- Redimensionnement des tables MiniCli2 et correction du routage des paramètres.\n- Ajout du diagnostic MEM?.\n- Rétablissement de la communication ESP-NOW/BURC.\n- Fusion des ateliers dans Studio Audio v1.1.",
+      "sourceReference": {
+        "project": "Sound_Smoke_S3_V3",
+        "kind": "current-avm-project-reference",
+        "matchesCompiledBinaryVerified": false,
+        "version": "3.4.7",
+        "state": "STABLE",
+        "workPoint": "",
+        "gitCommit": "45cb7e6382c804442bbbef95e6fad0e3d1c34006",
+        "workingTreeModified": true
+      }
     }
   ]
 }
