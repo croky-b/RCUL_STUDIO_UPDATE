@@ -1,5 +1,7 @@
 # RCUL Studio — Firmwares et mises à jour
 
+> **Crédit :** le protocole RCUL a été créé par **[RC-NAVY](http://p.loussouarn.free.fr/)**. Voir aussi le [projet historique ESP32-BURC-Screen](https://github.com/pierrotm777/ESP32-BURC-Screen).
+
 Ce dépôt permet de distribuer les firmwares de la suite RCUL. La programmation et les mises à jour se font directement en USB depuis **RCUL Studio Cartes**, sans Arduino IDE ni compilation sur le PC de l'utilisateur.
 
 ## Première installation — Sound & Smoke S3
