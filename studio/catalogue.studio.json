@@ -9,6 +9,14 @@
       "size": 1033502,
       "sha256": "ddec7a46ff57ce1ffce92fde9c49e8341629216aae156e3eace7fbc37a4f0f0f",
       "notes": ""
+    },
+    {
+      "id": "audio",
+      "version": "1.2",
+      "file": "RCUL_Studio_Audio_v1_2.html",
+      "size": 18987097,
+      "sha256": "27a1b3a4e5d3ae41c693597dc07fb6c191ebb819ac14358259499aa53db9e202",
+      "notes": ""
     }
   ]
 }
