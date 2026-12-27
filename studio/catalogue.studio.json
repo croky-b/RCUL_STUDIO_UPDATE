@@ -1,0 +1,14 @@
+{
+  "format": "rcul-studio-catalog",
+  "schemaVersion": 1,
+  "applications": [
+    {
+      "id": "cartes",
+      "version": "0.134",
+      "file": "RCUL_Studio_Cartes_v0_134.html",
+      "size": 1033502,
+      "sha256": "ddec7a46ff57ce1ffce92fde9c49e8341629216aae156e3eace7fbc37a4f0f0f",
+      "notes": ""
+    }
+  ]
+}
