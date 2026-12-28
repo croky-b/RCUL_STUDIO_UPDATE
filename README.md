@@ -67,13 +67,9 @@ Brancher la carte par USB. Suivre uniquement la procédure correspondant à son 
 3. Relâcher **BOOT** et attendre la détection du port de programmation.
 4. Cliquer sur **Choisir le port USB** et sélectionner le port ROM, généralement **USB Serial/JTAG** (VID `303A`, PID `1001`). Éviter le port CDC/TinyUSB audio du programme existant.
 
-#### BURC et Mini L&S — BOOT manuel
+#### BURC et Mini L&S
 
-Sur le **BURC UEDX80480043E-WB-A** et la **Mini L&S ESP32-S3 MINI N4R2**, le mode testé est **BOOT manuel** avec le bouton physique **BOOT**.
-
-- Dans **Connexion**, sélectionner **BOOT manuel (recommandé, USB natif)**.
-- Pour entrer en mode programmation, maintenir **BOOT**, appuyer puis relâcher **RESET** et relâcher **BOOT**.
-- Vérifier que le port USB de programmation de la carte est sélectionné avant de passer à l’étape 5.
+Utiliser le mode **BOOT manuel**.
 
 ### 5. Installer
 
