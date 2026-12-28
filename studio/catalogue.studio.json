@@ -4,11 +4,11 @@
   "applications": [
     {
       "id": "cartes",
-      "version": "0.135",
-      "file": "RCUL_Studio_Cartes_v0_135.html",
-      "size": 1095441,
-      "sha256": "f89917ce504c5f3b8675083e8c4541d81461e789c413b7b4257c9af8184ec4b6",
-      "notes": "Infobulles modifiables depuis Aide, consignes d’installation par carte et correction des gains MultiRPM. Vérifiez les deux gains des anciens projets avant envoi."
+      "version": "0.136",
+      "file": "RCUL_Studio_Cartes_v0_136.html",
+      "size": 1099043,
+      "sha256": "b2810551eda72f6cc553342cf89c2a0d87e258d491b878b24aab16f3a4f719ab",
+      "notes": "Envoi USB direct des projets hors connexion Sound & Smoke et Light & Servo. Lecture native automatique sans remplacer le projet. Aucun changement de firmware."
     },
     {
       "id": "audio",
