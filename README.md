@@ -13,8 +13,8 @@ Cliquer sur la version dans le tableau. Si le navigateur affiche le contenu JSON
 | Carte physique | Matériel du pack | Pack complet | Connexion (étape 4) |
 | --- | --- | --- | --- |
 | Sound & Smoke S3 | ESP32-S3 NANO N16R8 | [3.4.9](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Sound_Smoke_S3_V3_3.4.9_complet.rcul-firmware.json) | USB natif |
-| BURC | UEDX80480043E-WB-A · ESP32-S3 | [2.13.8](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/BURC_V2_2.13.8_complet.rcul-firmware.json) | Selon le port USB utilisé |
-| Mini L&S | ESP32-S3 MINI N4R2 | [3.2.0](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Mini_L_S_V3_3.2.0_complet.rcul-firmware.json) | Selon le port USB utilisé |
+| BURC | UEDX80480043E-WB-A · ESP32-S3 | [2.13.8](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/BURC_V2_2.13.8_complet.rcul-firmware.json) | BOOT manuel |
+| Mini L&S | ESP32-S3 MINI N4R2 | [3.2.0](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Mini_L_S_V3_3.2.0_complet.rcul-firmware.json) | BOOT manuel |
 | Light & Servo | ESP32-WROOM-32 D1 MINI | [3.4.4](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Light_Servo_V3_3.4.4_complet.rcul-firmware.json) | Reset automatique |
 | Waveshare Servo ESP32 | ESP32 Servo Driver Expansion Board | [0.5.4](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Waveshare_RCUL_0.5.4_complet.rcul-firmware.json) | Port USB avant BOOT |
 
@@ -67,10 +67,13 @@ Brancher la carte par USB. Suivre uniquement la procédure correspondant à son 
 3. Relâcher **BOOT** et attendre la détection du port de programmation.
 4. Cliquer sur **Choisir le port USB** et sélectionner le port ROM, généralement **USB Serial/JTAG** (VID `303A`, PID `1001`). Éviter le port CDC/TinyUSB audio du programme existant.
 
-#### BURC et Mini L&S
+#### BURC et Mini L&S — BOOT manuel
 
-- Si le port est relié directement à l’USB natif de l’ESP32-S3, suivre la procédure USB natif ci-dessus.
-- Si le port passe par un adaptateur USB-série avec commande automatique de BOOT et RESET, sélectionner **Reset automatique**, puis choisir son port.
+Sur le **BURC UEDX80480043E-WB-A** et la **Mini L&S ESP32-S3 MINI N4R2**, le mode testé est **BOOT manuel** avec le bouton physique **BOOT**.
+
+- Dans **Connexion**, sélectionner **BOOT manuel (recommandé, USB natif)**.
+- Pour entrer en mode programmation, maintenir **BOOT**, appuyer puis relâcher **RESET** et relâcher **BOOT**.
+- Vérifier que le port USB de programmation de la carte est sélectionné avant de passer à l’étape 5.
 
 ### 5. Installer
 
