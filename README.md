@@ -27,17 +27,17 @@ Le pack complet contient le bootloader, la table de partitions, le fichier d’i
 3. Dans **Mises à jour → Installer sur une nouvelle carte**, charger le fichier `*_complet.rcul-firmware.json`.
 4. Sélectionner la **carte physique**. Vérifier le modèle, le processeur, la version, la capacité Flash et la mention **4 segments vérifiés**.
 
-### 3. Choisir le mode d'installation
+### 3. Choisir le mode d’installation
 
-| Situation | Mode |
+**Une carte achetée neuve peut déjà contenir un programme d’usine.**
+
+> **Attention** — Les modes **Réinstallation complète** et **Nouvelle carte** effacent toute la Flash interne, y compris le programme, les réglages NVS et les fichiers internes. La carte SD externe reste intacte.
+
+| Mode | Quand l’utiliser |
 | --- | --- |
-| Carte dont la zone de démarrage Flash est vierge | Nouvelle carte (zone de démarrage vierge) |
-| Module neuf livré avec un programme d'usine ou carte à réinitialiser | Réinstallation complète (effacement) |
-| Carte RCUL déjà configurée, à mettre à jour sans perdre ses réglages | Mettre à jour une carte (autre entrée du menu) |
-
-> **Attention :** l'installation initiale et la réinstallation complète effacent la Flash interne. Les réglages NVS et les éventuels fichiers internes sont perdus. La carte SD externe n'est pas programmée par cette opération. Pour conserver une configuration RCUL existante, utiliser la mise à jour classique et effectuer une sauvegarde au préalable.
-
-Si une carte vendue comme neuve possède déjà un programme d'usine, le mode « Nouvelle carte » peut refuser l'installation. Dans ce cas, si aucun contenu ne doit être conservé, utiliser « Réinstallation complète ».
+| **Réinstallation complète (effacement)** | **Mode recommandé pour une première installation si aucun contenu de la Flash n’est à conserver**, même sur une carte neuve livrée avec un programme d’usine. |
+| **Nouvelle carte (zone de démarrage vierge)** | Uniquement si la zone de démarrage est vierge. Si elle contient déjà des données, l’installation est refusée avant toute écriture. |
+| **Mettre à jour une carte** | Pour mettre à jour une carte RCUL déjà opérationnelle en conservant ses réglages. Sauvegarder la configuration puis choisir cette autre entrée du menu **Mises à jour**. |
 
 ### 4. Connecter la carte au port de programmation
 
