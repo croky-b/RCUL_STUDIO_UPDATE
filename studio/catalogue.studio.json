@@ -4,11 +4,11 @@
   "applications": [
     {
       "id": "cartes",
-      "version": "0.134",
-      "file": "RCUL_Studio_Cartes_v0_134.html",
-      "size": 1033502,
-      "sha256": "ddec7a46ff57ce1ffce92fde9c49e8341629216aae156e3eace7fbc37a4f0f0f",
-      "notes": ""
+      "version": "0.135",
+      "file": "RCUL_Studio_Cartes_v0_135.html",
+      "size": 1095441,
+      "sha256": "f89917ce504c5f3b8675083e8c4541d81461e789c413b7b4257c9af8184ec4b6",
+      "notes": "Infobulles modifiables depuis Aide, consignes d’installation par carte et correction des gains MultiRPM. Vérifiez les deux gains des anciens projets avant envoi."
     },
     {
       "id": "audio",
