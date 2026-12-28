@@ -4,32 +4,28 @@
 
 Ce dépôt permet de distribuer les firmwares de la suite RCUL. La programmation et les mises à jour se font directement en USB depuis **RCUL Studio Cartes**, sans Arduino IDE ni compilation sur le PC de l'utilisateur.
 
-## Première installation — Sound & Smoke S3
+## Première installation
 
-| Carte | Matériel | Firmware d'installation |
-| --- | --- | --- |
-| Sound & Smoke S3 | ESP32-S3 NANO N16R8 (16 Mo Flash, 8 Mo PSRAM) | [Télécharger le pack complet 3.4.9](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Sound_Smoke_S3_V3_3.4.9_complet.rcul-firmware.json) |
+### 1. Télécharger le pack correspondant à la carte
 
-> Le pack complet contient le bootloader, la table de partitions, le fichier d'initialisation OTA (boot_app0) et le programme. Il est destiné à la variante matérielle indiquée ci-dessus. Ne pas l'utiliser sur une autre carte ou un autre modèle d'ESP32 sans vérifier sa compatibilité.
+Cliquer sur la version dans le tableau. Si le navigateur affiche le contenu JSON, enregistrer le fichier en conservant son extension `.rcul-firmware.json`.
 
-### 1. Prérequis
+| Carte physique | Matériel du pack | Pack complet | Connexion (étape 4) |
+| --- | --- | --- | --- |
+| Sound & Smoke S3 | ESP32-S3 NANO N16R8 | [3.4.9](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Sound_Smoke_S3_V3_3.4.9_complet.rcul-firmware.json) | USB natif |
+| BURC | UEDX80480043E-WB-A · ESP32-S3 | [2.13.8](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/BURC_V2_2.13.8_complet.rcul-firmware.json) | Selon le port USB utilisé |
+| Mini L&S | ESP32-S3 MINI N4R2 | [3.2.0](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Mini_L_S_V3_3.2.0_complet.rcul-firmware.json) | Selon le port USB utilisé |
+| Light & Servo | ESP32-WROOM-32 D1 MINI | [3.4.4](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Light_Servo_V3_3.4.4_complet.rcul-firmware.json) | Reset automatique |
+| Waveshare Servo ESP32 | ESP32 Servo Driver Expansion Board | [0.5.4](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Waveshare_RCUL_0.5.4_complet.rcul-firmware.json) | Port USB avant BOOT |
 
-- RCUL Studio Cartes **0.134 ou supérieur**.
-- Un ordinateur avec Google Chrome ou Microsoft Edge (compatibles Web Serial).
-- Un câble USB de données.
-- Une carte Sound & Smoke S3 équipée d'un ESP32-S3 N16R8.
+Le pack complet contient le bootloader, la table de partitions, le fichier d’initialisation OTA (`boot_app0`) et le programme. Vérifier la référence exacte du matériel avant toute installation.
 
-Débrancher les moteurs, ESC, servos et autres actionneurs avant la programmation. Fermer Arduino IDE, le moniteur série et toute autre application utilisant le port de la carte.
+### 2. Charger le pack dans RCUL Studio Cartes
 
-### 2. Télécharger le firmware
-
-1. Télécharger le [pack d'installation complet 3.4.9](https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/Sound_Smoke_S3_V3_3.4.9_complet.rcul-firmware.json). Si le navigateur affiche le contenu JSON, enregistrer la page en tant que fichier `.json`.
-2. Ouvrir RCUL Studio Cartes.
-3. Dans le menu **Mises à jour**, choisir **Installer sur une nouvelle carte**.
-4. Charger le fichier `Sound_Smoke_S3_V3_3.4.9_complet.rcul-firmware.json`.
-5. Sélectionner la carte physique **Sound & Smoke**.
-
-Le configurateur valide le pack et affiche le type de carte, le processeur, la version, la capacité Flash attendue et les quatre segments vérifiés.
+1. Débrancher moteurs, ESC, servos et autres actionneurs. Fermer Arduino IDE, les moniteurs série et toute session RCUL qui utilise le port.
+2. Ouvrir [RCUL Studio](https://github.com/croky-b/RCUL_STUDIO/releases/latest) avec Chrome ou Edge. Utiliser **Cartes 0.134 ou supérieur** et un câble USB de données.
+3. Dans **Mises à jour → Installer sur une nouvelle carte**, charger le fichier `*_complet.rcul-firmware.json`.
+4. Sélectionner la **carte physique**. Vérifier le modèle, le processeur, la version, la capacité Flash et la mention **4 segments vérifiés**.
 
 ### 3. Choisir le mode d'installation
 
@@ -43,21 +39,42 @@ Le configurateur valide le pack et affiche le type de carte, le processeur, la v
 
 Si une carte vendue comme neuve possède déjà un programme d'usine, le mode « Nouvelle carte » peut refuser l'installation. Dans ce cas, si aucun contenu ne doit être conservé, utiliser « Réinstallation complète ».
 
-### 4. Mettre la carte en mode BOOT
+### 4. Connecter la carte au port de programmation
 
-Pour l'ESP32-S3 connecté en USB natif :
+Brancher la carte par USB. Suivre uniquement la procédure correspondant à son interface.
 
-1. Brancher la carte en USB.
-2. Choisir le mode de connexion **BOOT manuel (recommandé, USB natif)**.
-3. Maintenir le bouton **BOOT** enfoncé.
-4. Appuyer puis relâcher le bouton **RESET** (également nommé EN ou RST selon la carte).
-5. Relâcher le bouton **BOOT**.
-6. Attendre la détection du nouveau port USB par le système.
-7. Cliquer sur **Choisir le port USB** et sélectionner le port de programmation de l'ESP32-S3, généralement identifié comme **USB Serial/JTAG**.
+#### Waveshare Servo ESP32 — choisir le port avant BOOT
 
-Le port de programmation peut être différent de celui utilisé en fonctionnement normal. Sur un ESP32-S3, le port USB Serial/JTAG est généralement identifié par VID `303A` et PID `1001`. Ne pas sélectionner le port USB CDC/TinyUSB du programme déjà installé.
+1. Choisir **BOOT manuel** dans Cartes.
+2. Cliquer sur **Choisir le port USB** et sélectionner le port **CP2102** de la Waveshare.
+3. Vérifier le modèle et cocher la confirmation d’effacement. Maintenir **BOOT / FLASH** (S1).
+4. Appuyer sur **RESET / RST** (S2) puis relâcher RESET en gardant BOOT enfoncé.
+5. Relâcher **BOOT** et cliquer immédiatement sur **Installer complètement**.
+6. Poursuivre à la confirmation finale de l’étape 5.
+
+> Sur cette Waveshare, garder le port CP2102 déjà sélectionné. Si le journal reste sur `Connecting...` puis affiche `Failed to connect with the device`, sélectionner de nouveau le port et refaire la séquence ci-dessus.
+
+#### Light & Servo — ESP32-WROOM-32 D1 MINI
+
+1. Sélectionner **Reset automatique (adaptateur USB-série)**.
+2. Cliquer sur **Choisir le port USB** et sélectionner le port de la carte.
+3. Passer à l’étape 5 sans appuyer sur RST. Le programmateur commande le redémarrage automatiquement.
+
+#### ESP32-S3 en USB natif — Sound & Smoke S3
+
+1. Choisir **BOOT manuel (recommandé, USB natif)**.
+2. Maintenir **BOOT**, appuyer sur **RESET** (EN ou RST), puis relâcher RESET.
+3. Relâcher **BOOT** et attendre la détection du port de programmation.
+4. Cliquer sur **Choisir le port USB** et sélectionner le port ROM, généralement **USB Serial/JTAG** (VID `303A`, PID `1001`). Éviter le port CDC/TinyUSB audio du programme existant.
+
+#### BURC et Mini L&S
+
+- Si le port est relié directement à l’USB natif de l’ESP32-S3, suivre la procédure USB natif ci-dessus.
+- Si le port passe par un adaptateur USB-série avec commande automatique de BOOT et RESET, sélectionner **Reset automatique**, puis choisir son port.
 
 ### 5. Installer
+
+Pour la Waveshare, reprendre directement au point 4 après la manipulation précédente.
 
 1. Vérifier que le modèle physique correspond au pack.
 2. Cocher la confirmation d'effacement de la Flash.
@@ -72,12 +89,12 @@ Ne pas débrancher la carte pendant l'effacement, la programmation ou la vérifi
 1. Après confirmation de la réussite de l'installation, fermer le dialogue.
 2. Appuyer sur **RESET** seul, sans maintenir BOOT.
 3. Reconnecter la carte à RCUL Studio Cartes par son port USB de fonctionnement normal.
-4. Vérifier la version du firmware (**3.4.9**) puis lire, configurer et enregistrer les réglages de la carte.
+4. Vérifier la version du firmware indiquée dans le tableau pour la carte installée puis lire, configurer et enregistrer les réglages de la carte.
 5. Pour Sound & Smoke, installer séparément les ressources audio nécessaires sur la carte SD si elles ne sont pas déjà présentes.
 
 ## Mises à jour suivantes
 
-Le pack d'installation complet 3.4.9 constitue un firmware de base. Il n'est pas nécessaire de réinstaller intégralement la carte pour passer à une version plus récente.
+Chaque pack complet fournit une version de départ. Il n'est pas nécessaire de réinstaller intégralement la carte pour passer à une version plus récente.
 
 Une fois la carte initialisée :
 
@@ -92,13 +109,13 @@ Une fois la carte initialisée :
 | Pack complet | Oui | Oui, si le découpage est compatible |
 | Pack de mise à jour | Non | Oui |
 
-Le catalogue [catalogue.rcul.json](catalogue.rcul.json) répertorie les versions proposées par le gestionnaire de mises à jour. Le pack d'installation complet est disponible séparément via le lien ci-dessus : il n'a pas besoin d'être ajouté au catalogue.
+Le catalogue [catalogue.rcul.json](catalogue.rcul.json) répertorie les versions proposées par le gestionnaire de mises à jour. Les packs complets sont disponibles séparément dans le tableau de première installation. Leur ajout au catalogue est facultatif.
 
 ## Dépannage
 
 | Message ou situation | Solution |
 | --- | --- |
-| `Failed to connect with the device` | Refaire la séquence BOOT + RESET, puis sélectionner le nouveau port USB de programmation. Vérifier que le câble USB transporte les données et qu'aucune autre application n'utilise le port. |
+| `Failed to connect with the device` | Reprendre l’étape 4 selon la carte. Pour la Waveshare, sélectionner le port CP2102 avant BOOT et RESET. Vérifier que le câble USB transporte les données et qu'aucune autre application n'utilise le port. |
 | Zone de démarrage non vierge | Une carte neuve peut être préprogrammée. Choisir la réinstallation complète uniquement si son contenu peut être effacé. |
 | Processeur, capacité Flash ou pack incompatible | Vérifier le modèle matériel et télécharger le pack approprié. Ne pas forcer l'installation. |
 | Programmation interrompue | Garder les actionneurs débranchés, remettre la carte en mode BOOT et relancer une réinstallation complète si l'effacement a déjà commencé. |
