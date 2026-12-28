@@ -58,7 +58,7 @@ Brancher la carte par USB. Suivre uniquement la procédure correspondant à son 
 
 1. Sélectionner **Reset automatique (adaptateur USB-série)**.
 2. Cliquer sur **Choisir le port USB** et sélectionner le port de la carte.
-3. Passer à l’étape 5 sans appuyer sur RST. Le programmateur commande le redémarrage automatiquement.
+3. Passer à l’étape 5 sans appuyer sur RST. Le programmateur gère automatiquement l’entrée en mode programmation.
 
 #### ESP32-S3 en USB natif — Sound & Smoke S3
 
@@ -84,13 +84,16 @@ Pour la Waveshare, reprendre directement au point 4 après la manipulation préc
 
 Ne pas débrancher la carte pendant l'effacement, la programmation ou la vérification. RCUL Studio contrôle le processeur et la capacité physique de la Flash, puis vérifie l'intégrité de chaque segment écrit.
 
-### 6. Redémarrer et configurer
+### 6. Débrancher et rebrancher la carte après l’installation
 
-1. Après confirmation de la réussite de l'installation, fermer le dialogue.
-2. Appuyer sur **RESET** seul, sans maintenir BOOT.
-3. Reconnecter la carte à RCUL Studio Cartes par son port USB de fonctionnement normal.
-4. Vérifier la version du firmware indiquée dans le tableau pour la carte installée puis lire, configurer et enregistrer les réglages de la carte.
-5. Pour Sound & Smoke, installer séparément les ressources audio nécessaires sur la carte SD si elles ne sont pas déjà présentes.
+> **Pour les cinq cartes, effectuer une coupure complète de l’alimentation après chaque installation ou réinstallation complète.** Un simple appui sur RESET peut laisser la carte sans démarrage, même si les quatre segments ont été vérifiés.
+
+1. Attendre la confirmation de réussite de l’installation et de la vérification des quatre segments. Fermer la fenêtre d’installation.
+2. Relâcher **BOOT** s’il est encore maintenu. **Débrancher le câble USB** et couper toute autre alimentation de la carte. Garder les actionneurs débranchés.
+3. Une fois la carte hors tension, **rebrancher le câble USB sans appuyer sur BOOT ni RESET**.
+4. Attendre la détection du port de fonctionnement normal. Dans RCUL Studio Cartes, cliquer sur **Connecter** et sélectionner ce port.
+5. Cliquer sur **Lire les réglages** et vérifier la version du firmware indiquée dans le tableau pour la carte installée.
+6. Pour Sound & Smoke, installer séparément les ressources audio nécessaires sur la carte SD si elles ne sont pas déjà présentes.
 
 ## Mises à jour suivantes
 
@@ -119,6 +122,6 @@ Le catalogue [catalogue.rcul.json](catalogue.rcul.json) répertorie les versions
 | Zone de démarrage non vierge | Une carte neuve peut être préprogrammée. Choisir la réinstallation complète uniquement si son contenu peut être effacé. |
 | Processeur, capacité Flash ou pack incompatible | Vérifier le modèle matériel et télécharger le pack approprié. Ne pas forcer l'installation. |
 | Programmation interrompue | Garder les actionneurs débranchés, remettre la carte en mode BOOT et relancer une réinstallation complète si l'effacement a déjà commencé. |
-| Carte non détectée après installation | Relâcher BOOT, appuyer sur RESET seul et sélectionner le port de fonctionnement normal de la carte. |
+| La carte ne démarre pas ou reste introuvable après une installation réussie | Reprendre l’étape 6. Débrancher l’USB et couper toute alimentation externe. Rebrancher l’USB sans toucher aux boutons, puis sélectionner le port de fonctionnement normal. |
 
 **Note :** les empreintes des fichiers permettent de détecter les corruptions ; elles ne constituent pas une signature numérique d'authenticité. Utiliser uniquement des firmwares provenant d'une source de confiance.
