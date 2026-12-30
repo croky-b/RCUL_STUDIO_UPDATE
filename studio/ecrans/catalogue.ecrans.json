@@ -1,0 +1,114 @@
+{
+  "format": "rcul-studio-ecrans-blocks",
+  "schemaVersion": 1,
+  "chunker": "gear64-sha256-v1",
+  "version": "37.11",
+  "file": "RCUL_Studio_Ecrans_V37_11.html",
+  "size": 40891803,
+  "sha256": "7898bb1d1dddfceb86f15ab0cad05997f69ec2c587b71ab09f472ef1cc583ad8",
+  "notes": "Reglages radio independants GPIO17/GPIO18 : entree SBUS, CPPM ou desactivee, sortie et polarite separees. Aucun changement de firmware.",
+  "blocks": [
+    {
+      "size": 4165132,
+      "sha256": "0897d7b6940cf870a4748668eac6a6270d3ea24364763f1666e2337878ff2802",
+      "encoded_size": 2680524,
+      "encoded_sha256": "2769c370921cf5fd56fc445fab409f649b981715cb1f51031a8710f825479bb2"
+    },
+    {
+      "size": 1534923,
+      "sha256": "6b03cfd8910acff9745680b67326ded9246ac0865d0cbdeb95d9d104080c2a72",
+      "encoded_size": 1448424,
+      "encoded_sha256": "5bd1ca1a9cec051c2f7f8459a06e27c6340b9534f14119897d2b17537b93024a"
+    },
+    {
+      "size": 1867481,
+      "sha256": "1a0a28d66ff5b1988f10ac4daef32bd5c9296ae52c0f5b70d65337ec04617e6c",
+      "encoded_size": 1825948,
+      "encoded_sha256": "74b6d6239cfdb1798fe8ee902ea5e03d85a33691fdb7f371f73ea97e7c50265d"
+    },
+    {
+      "size": 2683419,
+      "sha256": "880f77431ec13a00e6658f024897cafb06dc0b55bd85774dd2290fa86f4c14cf",
+      "encoded_size": 2596996,
+      "encoded_sha256": "7280a9d042293a7d6b7f870ccad8229d7936f045df9f4e3a76e03c86fdab8b02"
+    },
+    {
+      "size": 1656251,
+      "sha256": "f5e55c22ea58c6516773c5ece45d597669af833b4d70b38f20c312d69696c2fe",
+      "encoded_size": 1624952,
+      "encoded_sha256": "4810474d473de4d2de48e32f966c98bf033098843317db7461dc1dea35c0d0a2"
+    },
+    {
+      "size": 4194304,
+      "sha256": "330faa23c63fe6ce164d20b14d69809fecb955e62766d601ab0d5d90add0e783",
+      "encoded_size": 4219776,
+      "encoded_sha256": "63951f1a7b2647c841f59ddd91dfff304713c2acc2016fb324f026a705255ae9"
+    },
+    {
+      "size": 2465964,
+      "sha256": "69f60466082d2520eacad3974046f3441b9d4785b90c37e2ac2cfa9fd6f4d82f",
+      "encoded_size": 2409572,
+      "encoded_sha256": "98c5ecd775600fc9fb0e8939a639d48bbf6fa02ef51ff74ae2e6cb3f2ab1cd42"
+    },
+    {
+      "size": 2140676,
+      "sha256": "6eb3fd528accb69993792e8652351808c763df2764169a0d0008d3ed2aa43e83",
+      "encoded_size": 2161704,
+      "encoded_sha256": "6325afa640e8e0f3bf3ee73ce24f1415abb64ab01ea50248f57b27b5863ce0ad"
+    },
+    {
+      "size": 2116810,
+      "sha256": "567c33b2ad565e2dedb8ff1279cc627440f24b67249ef6173f01c0dc80b235b1",
+      "encoded_size": 2025404,
+      "encoded_sha256": "0665f915bebfe6a9f0f739c42465307add423d029174567be456454a90755a42"
+    },
+    {
+      "size": 2793928,
+      "sha256": "253863916128399a6ea804987217df69d4c3fa9b0476907c963239004047c0bd",
+      "encoded_size": 2659036,
+      "encoded_sha256": "1c775387a681ab193e51eb143a951f1352090bb20eafa31c92e3d43c95c65eea"
+    },
+    {
+      "size": 3062886,
+      "sha256": "5436e9b2ba7b069c079b174cd74abaeef77a1e0bc459ba606268bfc37d240ad4",
+      "encoded_size": 2941372,
+      "encoded_sha256": "39b520780b803798467e16c20f82bc5044e841ce374648847b8e0a7f47e6b93c"
+    },
+    {
+      "size": 1620636,
+      "sha256": "07a4825389041bbb53f4785857c2a5ff241cb776dc65aa803376e032f41d0b9a",
+      "encoded_size": 1530208,
+      "encoded_sha256": "96b5859dedca139db0f841473fa2f55458d3c7d562e97fe73b4a69d3a9be4163"
+    },
+    {
+      "size": 2007261,
+      "sha256": "6a6a98b1b1e5210a457a060837401ad089c2a4d171a210561f5b49a315a282aa",
+      "encoded_size": 1902012,
+      "encoded_sha256": "2d2fba1c4e3bd2d63253b8da56481882b85a1aff512f2ad2192204649e7cba86"
+    },
+    {
+      "size": 2077785,
+      "sha256": "cc7d0445840f123445a0b8df9ca5f6404a2bd04084ec6acbf346bec69ba5d7c5",
+      "encoded_size": 1957160,
+      "encoded_sha256": "3178d0d0cfbacf150a945f79da17abf36bd4147a58091fff9ddbe548a93cf743"
+    },
+    {
+      "size": 3561470,
+      "sha256": "ec9baffff560f0dfb15068d35ff7f155094625031f69015c6487b5d5ef331c36",
+      "encoded_size": 3502012,
+      "encoded_sha256": "a6d7533e1163cfec1dc9cf3c3ae2ed526de35878860716940dba58d8177da231"
+    },
+    {
+      "size": 1093320,
+      "sha256": "f6cdc0eca155ae0eb718df185eedfe64ad3daec4e1df7e7b519ce3c9ebddb78d",
+      "encoded_size": 1051188,
+      "encoded_sha256": "32c7fa0571e43a61d82beb50d25401817bd5560cbe6d71ab97e19c0193140da2"
+    },
+    {
+      "size": 1849557,
+      "sha256": "9365da6ee397acdd4c2c8ad6145b315df40c277d68b3e1cd916986305476252f",
+      "encoded_size": 1779968,
+      "encoded_sha256": "66feace20e20cfed8075d7912904fd21e4c4120cde7aa9fe557f451f9ccfb55e"
+    }
+  ]
+}
