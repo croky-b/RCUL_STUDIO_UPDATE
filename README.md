@@ -1,8 +1,12 @@
 # RCUL Studio — Firmwares et mises à jour
 
+**Français** · [English](README.en.md)
+
 > **Crédit :** le protocole **RC Universal Link (RCUL)** — *Radio Controlled Universal Link* (Lien Radio Commandé Universel) — a été créé par **[Philippe Loussouarn (RC-NAVY)](http://p.loussouarn.free.fr/)**. Voir aussi la [présentation du système BURC/RCUL sur Modelisme.com](https://www.modelisme.com/forum/threads/boitier-universel-rc.214196/) et le [projet historique ESP32-BURC-Screen](https://github.com/pierrotm777/ESP32-BURC-Screen).
 
 Ce dépôt permet de distribuer les firmwares de la suite RCUL. La programmation et les mises à jour se font directement en USB depuis **RCUL Studio Cartes**, sans Arduino IDE ni compilation sur le PC de l'utilisateur.
+
+Consulter le [dépôt principal RCUL Studio](https://github.com/croky-b/RCUL_STUDIO) pour l'installation de la suite, la documentation et les fichiers de fabrication.
 
 ## Première installation
 
