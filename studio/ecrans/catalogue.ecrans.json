@@ -2,23 +2,23 @@
   "format": "rcul-studio-ecrans-blocks",
   "schemaVersion": 1,
   "chunker": "gear64-sha256-v1",
-  "version": "37.13",
-  "file": "RCUL_Studio_Ecrans_V37_13.html",
-  "size": 40962727,
-  "sha256": "9b1628b0999d177bb9ce8de8695dfc0908e37589ede17f50b8304fdd0aa6836e",
-  "notes": "Interface bilingue français / anglais : textes, menus, commandes, aide et réglages. Aucun changement de firmware.",
+  "version": "37.14",
+  "file": "RCUL_Studio_Ecrans_V37_14.html",
+  "size": 40963499,
+  "sha256": "6133fb57bc1d680db6c374b3772b3da1019d144975237b7354751b7f011746f0",
+  "notes": "Entrée radio GPIO18 : nouveau mode UART / Lua EdgeTX (AUX1), en plus des modes SBUS, CPPM et entrée désactivée. Interface FR/EN. Firmware BURC compatible requis.",
   "blocks": [
     {
       "size": 4194304,
-      "sha256": "25291cc6c8f90f8b33c1f44cd9fe980daaa1d3b14b646247b6a93bae2771c2da",
-      "encoded_size": 2666696,
-      "encoded_sha256": "88a1491d76facd5981361b395640fdca731b8be724b2b3168416073c78fa5dc2"
+      "sha256": "a9abaf7efc8e1d521c1ef96659732184fe0c8ed944cb3eb428cba0a2c753ad92",
+      "encoded_size": 2666284,
+      "encoded_sha256": "6be2655485b2b321118a780ef373a00229e4bb25af97a28f22d0d62e3cb9c57c"
     },
     {
-      "size": 1576523,
-      "sha256": "d4ad8622df475d4c6335f421e7c09e96855be907e87d258edddfe04e60628aa2",
-      "encoded_size": 1489528,
-      "encoded_sha256": "9ed1c187c0469ffadc06af34a977e256e3e149b9a43f9b546461f243226f5365"
+      "size": 1577292,
+      "sha256": "06e0d77f101d35d4fe7f62e91c76d0da91ce3997ee6d34b591f49477af2044a7",
+      "encoded_size": 1490228,
+      "encoded_sha256": "92a49dd2e895acb24223e0a2b6c3536266cb02104b057518081dc8d985bb3f14"
     },
     {
       "size": 1867481,
@@ -105,10 +105,10 @@
       "encoded_sha256": "32c7fa0571e43a61d82beb50d25401817bd5560cbe6d71ab97e19c0193140da2"
     },
     {
-      "size": 1849709,
-      "sha256": "393ca87cd3e8c9da696f0988d50b4e0de3f694023e4cae6ad83f43cdad19287a",
-      "encoded_size": 1780020,
-      "encoded_sha256": "6f3094efba700550f75737db91658c6ba53e1cd8f1d0544f86bb76c4dc709369"
+      "size": 1849712,
+      "sha256": "71cc2e4023b4a50d6e417a2c958f16b51bc0d8857c1ff3ded4191d58c083f2f3",
+      "encoded_size": 1780016,
+      "encoded_sha256": "cfc37e9a3687a3b0eca9538a841e013b4558d1caf3ba823161a559eb5dd72c8e"
     }
   ]
 }
