@@ -126,7 +126,7 @@ In **Update a board** (Mettre à jour une carte), the **“Board already in BOOT
 
 Never tick this checkbox simply because you are installing firmware: it confirms that the board is **already** in manual BOOT mode and disables the automatic reset attempt.
 
-For the **BURC**, automatic entry works with the CH340 interface: there is no need to press BOOT or RESET or remove the screen from its TX16S mount. Automatic entry depends on the hardware; if it fails, follow the board-specific manual BOOT procedure, then tick the checkbox.
+Automatic entry depends on the hardware; if it fails, follow the board-specific manual BOOT procedure, then tick the checkbox.
 
 The first-time installation procedures described above remain separate.
 
