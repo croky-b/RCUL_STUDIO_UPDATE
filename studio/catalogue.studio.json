@@ -4,11 +4,11 @@
   "applications": [
     {
       "id": "cartes",
-      "version": "0.136",
-      "file": "RCUL_Studio_Cartes_v0_136.html",
-      "size": 1099043,
-      "sha256": "b2810551eda72f6cc553342cf89c2a0d87e258d491b878b24aab16f3a4f719ab",
-      "notes": "Envoi USB direct des projets hors connexion Sound & Smoke et Light & Servo. Lecture native automatique sans remplacer le projet. Aucun changement de firmware."
+      "version": "0.138",
+      "file": "RCUL_Studio_Cartes_v0_138.html",
+      "size": 1325032,
+      "sha256": "33dafede68ee2922c8b26c7c71b282ff80b7c2769c6880ce3ebf2b580dc51c71",
+      "notes": "Interface bilingue français / anglais : menus, réglages, messages, 397 infobulles. Aucun changement de firmware ni des paramètres envoyés aux cartes."
     },
     {
       "id": "audio",

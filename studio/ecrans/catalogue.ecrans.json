@@ -2,23 +2,23 @@
   "format": "rcul-studio-ecrans-blocks",
   "schemaVersion": 1,
   "chunker": "gear64-sha256-v1",
-  "version": "37.11",
-  "file": "RCUL_Studio_Ecrans_V37_11.html",
-  "size": 40891803,
-  "sha256": "7898bb1d1dddfceb86f15ab0cad05997f69ec2c587b71ab09f472ef1cc583ad8",
-  "notes": "Reglages radio independants GPIO17/GPIO18 : entree SBUS, CPPM ou desactivee, sortie et polarite separees. Aucun changement de firmware.",
+  "version": "37.13",
+  "file": "RCUL_Studio_Ecrans_V37_13.html",
+  "size": 40962727,
+  "sha256": "9b1628b0999d177bb9ce8de8695dfc0908e37589ede17f50b8304fdd0aa6836e",
+  "notes": "Interface bilingue français / anglais : textes, menus, commandes, aide et réglages. Aucun changement de firmware.",
   "blocks": [
     {
-      "size": 4165132,
-      "sha256": "0897d7b6940cf870a4748668eac6a6270d3ea24364763f1666e2337878ff2802",
-      "encoded_size": 2680524,
-      "encoded_sha256": "2769c370921cf5fd56fc445fab409f649b981715cb1f51031a8710f825479bb2"
+      "size": 4194304,
+      "sha256": "25291cc6c8f90f8b33c1f44cd9fe980daaa1d3b14b646247b6a93bae2771c2da",
+      "encoded_size": 2666696,
+      "encoded_sha256": "88a1491d76facd5981361b395640fdca731b8be724b2b3168416073c78fa5dc2"
     },
     {
-      "size": 1534923,
-      "sha256": "6b03cfd8910acff9745680b67326ded9246ac0865d0cbdeb95d9d104080c2a72",
-      "encoded_size": 1448424,
-      "encoded_sha256": "5bd1ca1a9cec051c2f7f8459a06e27c6340b9534f14119897d2b17537b93024a"
+      "size": 1576523,
+      "sha256": "d4ad8622df475d4c6335f421e7c09e96855be907e87d258edddfe04e60628aa2",
+      "encoded_size": 1489528,
+      "encoded_sha256": "9ed1c187c0469ffadc06af34a977e256e3e149b9a43f9b546461f243226f5365"
     },
     {
       "size": 1867481,
@@ -105,10 +105,10 @@
       "encoded_sha256": "32c7fa0571e43a61d82beb50d25401817bd5560cbe6d71ab97e19c0193140da2"
     },
     {
-      "size": 1849557,
-      "sha256": "9365da6ee397acdd4c2c8ad6145b315df40c277d68b3e1cd916986305476252f",
-      "encoded_size": 1779968,
-      "encoded_sha256": "66feace20e20cfed8075d7912904fd21e4c4120cde7aa9fe557f451f9ccfb55e"
+      "size": 1849709,
+      "sha256": "393ca87cd3e8c9da696f0988d50b4e0de3f694023e4cae6ad83f43cdad19287a",
+      "encoded_size": 1780020,
+      "encoded_sha256": "6f3094efba700550f75737db91658c6ba53e1cd8f1d0544f86bb76c4dc709369"
     }
   ]
 }
