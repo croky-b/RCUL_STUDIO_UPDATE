@@ -323,6 +323,24 @@
         "gitCommit": "3c3a36c6debbde7253279352fb74b484a8e9a5e4",
         "workingTreeModified": false
       }
+    },
+    {
+      "target": "BURC",
+      "variant": "BURC ESP32-S3",
+      "version": "2.13.9",
+      "channel": "test",
+      "url": "https://raw.githubusercontent.com/croky-b/RCUL_STUDIO_UPDATE/main/BURC_2_13_9.rcul-firmware.json",
+      "notes": "",
+      "sourceReference": {
+        "project": "BURC_V2",
+        "kind": "current-avm-project-reference",
+        "matchesCompiledBinaryVerified": false,
+        "version": "2.13.9",
+        "state": "STABLE",
+        "workPoint": "",
+        "gitCommit": "d194e43aae685c493c4b5aea8ad27d42de08fa5c",
+        "workingTreeModified": false
+      }
     }
   ]
 }
