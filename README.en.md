@@ -112,6 +112,15 @@ Once the board has been initialised:
 4. Use **Mettre à jour une carte** (Update a board), not complete reinstallation.
 5. Back up the configuration and follow the programming instructions.
 
+### BURC — updating without the BOOT button
+
+1. Connect the BURC via USB and let it start normally, without pressing BOOT or RESET.
+2. In **Update a board** (Mettre à jour une carte), leave the **“Board already in BOOT mode”** checkbox unchecked (no identification or reset beforehand).
+3. Select the BURC USB port and confirm that it matches the selected package.
+4. Start the update: Cartes automatically enters programming mode.
+
+There is no need to remove the BURC from its TX16S mount or press the BOOT and RESET buttons. Only tick this checkbox if the board has already been manually placed in BOOT mode.
+
 | Package type | First-time installation | Standard update |
 | --- | :---: | :---: |
 | Complete package | Yes | Yes, if the partition layout is compatible |
@@ -123,7 +132,7 @@ The [catalogue.rcul.json](catalogue.rcul.json) catalogue lists versions offered 
 
 | Message or situation | Solution |
 | --- | --- |
-| `Failed to connect with the device` | Repeat step 4 according to the board. For Waveshare, select the CP2102 port before BOOT and RESET. Check that the USB cable carries data and no other application is using the port. |
+| `Failed to connect with the device` | When updating a normally running BURC, make sure the “Board already in BOOT mode” checkbox is unchecked. For first-time installation, repeat step 4 according to the board. For Waveshare, select the CP2102 port before BOOT and RESET. Check that the USB cable carries data and no other application is using the port. |
 | Boot area is not blank | A new board may be preprogrammed. Choose complete reinstallation only if its contents can be erased. |
 | Incompatible processor, flash capacity or package | Check the hardware model and download the appropriate package. Do not force installation. |
 | Programming interrupted | Keep the actuators disconnected, put the board back into BOOT mode and restart a complete reinstallation if erasing has already begun. |
