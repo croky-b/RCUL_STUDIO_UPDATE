@@ -102,13 +102,16 @@ Ne pas débrancher la carte pendant l'effacement, la programmation ou la vérifi
 
 Chaque pack complet fournit une version de départ. Il n'est pas nécessaire de réinstaller intégralement la carte pour passer à une version plus récente.
 
+> **Important — mise à jour normale : ne pas appuyer sur BOOT ou RESET et laisser la case « Carte déjà en mode BOOT » DÉCOCHÉE.** Le BOOT manuel est réservé aux premières installations qui le nécessitent ou au dépannage, si le reset automatique échoue.
+
 Une fois la carte initialisée :
 
 1. Dans RCUL Studio Cartes, ouvrir **Mises à jour → Vérifier sur GitHub**.
 2. Sélectionner la carte, le modèle et la version souhaitée dans le catalogue. Pour une version publiée dans le canal d'essai, activer l'affichage des versions d'essai.
 3. Télécharger le pack de mise à jour correspondant.
 4. Utiliser **Mettre à jour une carte**, et non la réinstallation complète.
-5. Sauvegarder la configuration et suivre les indications de programmation.
+5. Brancher la carte en USB, la laisser démarrer normalement, puis sauvegarder la configuration.
+6. **Vérifier que la case « Carte déjà en mode BOOT » est décochée**, sélectionner et confirmer le port USB, puis lancer la mise à jour. Cartes tente automatiquement le passage en mode programmation.
 
 ### Mode de programmation — règle pour toutes les cartes
 
@@ -119,7 +122,7 @@ Dans **Mettre à jour une carte**, la case **« Carte déjà en mode BOOT (sans 
 | **Décochée (par défaut)** | Carte en fonctionnement normal : Cartes tente automatiquement le passage en mode programmation. |
 | **Cochée** | Carte déjà placée manuellement en mode BOOT : Cartes se connecte au bootloader sans reset préalable. |
 
-Pour une mise à jour classique, brancher la carte en USB, la laisser démarrer normalement, laisser la case décochée, choisir le port correspondant et confirmer le pack avant de lancer la mise à jour.
+Ne jamais cocher cette case simplement parce que l'on installe un firmware : elle confirme que la carte est **déjà** en mode BOOT manuel, et désactive la tentative de reset automatique.
 
 Pour le **BURC**, le passage automatique fonctionne avec l'interface CH340 : aucun bouton BOOT ou RESET à manipuler et aucun démontage du support TX16S. La disponibilité du passage automatique dépend du matériel ; si ce dernier échoue, appliquer la procédure BOOT manuel adaptée à la carte, puis cocher la case.
 
