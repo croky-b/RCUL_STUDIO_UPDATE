@@ -112,14 +112,20 @@ Once the board has been initialised:
 4. Use **Mettre à jour une carte** (Update a board), not complete reinstallation.
 5. Back up the configuration and follow the programming instructions.
 
-### BURC — updating without the BOOT button
+### Programming mode — rule for all boards
 
-1. Connect the BURC via USB and let it start normally, without pressing BOOT or RESET.
-2. In **Update a board** (Mettre à jour une carte), leave the **“Board already in BOOT mode”** checkbox unchecked (no identification or reset beforehand).
-3. Select the BURC USB port and confirm that it matches the selected package.
-4. Start the update: Cartes automatically enters programming mode.
+In **Update a board** (Mettre à jour une carte), the **“Board already in BOOT mode”** checkbox applies to all RCUL boards (no identification or prior reset):
 
-There is no need to remove the BURC from its TX16S mount or press the BOOT and RESET buttons. Only tick this checkbox if the board has already been manually placed in BOOT mode.
+| Checkbox state | When to use it |
+| --- | --- |
+| **Unchecked (default)** | Board running normally: Cartes attempts to enter programming mode automatically. |
+| **Checked** | Board already placed manually in BOOT mode: Cartes connects to the bootloader without a prior reset. |
+
+For a standard update, connect the board via USB, let it start normally, leave the checkbox unchecked, select the appropriate port and confirm the package before starting the update.
+
+For the **BURC**, automatic entry works with the CH340 interface: there is no need to press BOOT or RESET or remove the screen from its TX16S mount. Automatic entry depends on the hardware; if it fails, follow the board-specific manual BOOT procedure, then tick the checkbox.
+
+The first-time installation procedures described above remain separate.
 
 | Package type | First-time installation | Standard update |
 | --- | :---: | :---: |
@@ -132,7 +138,7 @@ The [catalogue.rcul.json](catalogue.rcul.json) catalogue lists versions offered 
 
 | Message or situation | Solution |
 | --- | --- |
-| `Failed to connect with the device` | When updating a normally running BURC, make sure the “Board already in BOOT mode” checkbox is unchecked. For first-time installation, repeat step 4 according to the board. For Waveshare, select the CP2102 port before BOOT and RESET. Check that the USB cable carries data and no other application is using the port. |
+| `Failed to connect with the device` | When updating a normally running board, make sure the “Board already in BOOT mode” checkbox is unchecked. If automatic reset fails, follow the board-specific manual BOOT procedure, then tick the checkbox. For first-time installation, repeat step 4 according to the board. For Waveshare, select the CP2102 port before BOOT and RESET. Check that the USB cable carries data and no other application is using the port. |
 | Boot area is not blank | A new board may be preprogrammed. Choose complete reinstallation only if its contents can be erased. |
 | Incompatible processor, flash capacity or package | Check the hardware model and download the appropriate package. Do not force installation. |
 | Programming interrupted | Keep the actuators disconnected, put the board back into BOOT mode and restart a complete reinstallation if erasing has already begun. |
