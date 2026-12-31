@@ -110,14 +110,20 @@ Une fois la carte initialisée :
 4. Utiliser **Mettre à jour une carte**, et non la réinstallation complète.
 5. Sauvegarder la configuration et suivre les indications de programmation.
 
-### BURC — mise à jour sans bouton BOOT
+### Mode de programmation — règle pour toutes les cartes
 
-1. Brancher le BURC en USB en le laissant démarrer normalement, sans appuyer sur BOOT ni RESET.
-2. Dans **Mettre à jour une carte**, laisser **décochée** la case **« Carte déjà en mode BOOT (sans identification ni reset préalable) »**.
-3. Choisir le port USB du BURC et confirmer qu'il correspond au pack sélectionné.
-4. Lancer la mise à jour : Cartes déclenche automatiquement le passage en mode programmation.
+Dans **Mettre à jour une carte**, la case **« Carte déjà en mode BOOT (sans identification ni reset préalable) »** concerne toutes les cartes RCUL :
 
-Cette procédure ne nécessite ni démontage du BURC de son support TX16S, ni manipulation des boutons BOOT et RESET. Ne cocher cette case que si la carte a déjà été placée manuellement en mode BOOT.
+| État de la case | Utilisation |
+| --- | --- |
+| **Décochée (par défaut)** | Carte en fonctionnement normal : Cartes tente automatiquement le passage en mode programmation. |
+| **Cochée** | Carte déjà placée manuellement en mode BOOT : Cartes se connecte au bootloader sans reset préalable. |
+
+Pour une mise à jour classique, brancher la carte en USB, la laisser démarrer normalement, laisser la case décochée, choisir le port correspondant et confirmer le pack avant de lancer la mise à jour.
+
+Pour le **BURC**, le passage automatique fonctionne avec l'interface CH340 : aucun bouton BOOT ou RESET à manipuler et aucun démontage du support TX16S. La disponibilité du passage automatique dépend du matériel ; si ce dernier échoue, appliquer la procédure BOOT manuel adaptée à la carte, puis cocher la case.
+
+Les procédures de première installation décrites plus haut restent distinctes.
 
 | Type de pack | Première installation | Mise à jour classique |
 | --- | :---: | :---: |
@@ -130,7 +136,7 @@ Le catalogue [catalogue.rcul.json](catalogue.rcul.json) répertorie les versions
 
 | Message ou situation | Solution |
 | --- | --- |
-| `Failed to connect with the device` | Pour une mise à jour du BURC en fonctionnement normal, vérifier que la case « Carte déjà en mode BOOT » est décochée. Pour une première installation, reprendre l’étape 4 selon la carte. Pour la Waveshare, sélectionner le port CP2102 avant BOOT et RESET. Vérifier que le câble USB transporte les données et qu'aucune autre application n'utilise le port. |
+| `Failed to connect with the device` | Pour une mise à jour en fonctionnement normal, vérifier que la case « Carte déjà en mode BOOT » est décochée. Si le reset automatique échoue, utiliser la procédure BOOT manuel de la carte puis cocher la case. Pour une première installation, reprendre l’étape 4 selon la carte. Pour la Waveshare, sélectionner le port CP2102 avant BOOT et RESET. Vérifier que le câble USB transporte les données et qu'aucune autre application n'utilise le port. |
 | Zone de démarrage non vierge | Une carte neuve peut être préprogrammée. Choisir la réinstallation complète uniquement si son contenu peut être effacé. |
 | Processeur, capacité Flash ou pack incompatible | Vérifier le modèle matériel et télécharger le pack approprié. Ne pas forcer l'installation. |
 | Programmation interrompue | Garder les actionneurs débranchés, remettre la carte en mode BOOT et relancer une réinstallation complète si l'effacement a déjà commencé. |
