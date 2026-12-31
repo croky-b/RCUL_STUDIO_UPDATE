@@ -124,7 +124,7 @@ Dans **Mettre à jour une carte**, la case **« Carte déjà en mode BOOT (sans 
 
 Ne jamais cocher cette case simplement parce que l'on installe un firmware : elle confirme que la carte est **déjà** en mode BOOT manuel, et désactive la tentative de reset automatique.
 
-Pour le **BURC**, le passage automatique fonctionne avec l'interface CH340 : aucun bouton BOOT ou RESET à manipuler et aucun démontage du support TX16S. La disponibilité du passage automatique dépend du matériel ; si ce dernier échoue, appliquer la procédure BOOT manuel adaptée à la carte, puis cocher la case.
+La disponibilité du passage automatique dépend du matériel ; si ce dernier échoue, appliquer la procédure BOOT manuel adaptée à la carte, puis cocher la case.
 
 Les procédures de première installation décrites plus haut restent distinctes.
 
