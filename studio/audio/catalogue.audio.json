@@ -1,0 +1,66 @@
+{
+  "format": "rcul-studio-audio-blocks",
+  "schemaVersion": 1,
+  "chunker": "gear64-sha256-v1",
+  "version": "1.3",
+  "file": "RCUL_Studio_Audio_v1_3.html",
+  "size": 19022623,
+  "sha256": "e23dd3fb179d3afefe64b298bb915b141fe9731cbb838b7a67c0819184fa5689",
+  "notes": "Interface bilingue français / anglais : synthétiseur, éditeur WAV, USB, messages et infobulles. Aucun changement de synthèse, encodage, banque de sons ou protocole.",
+  "blocks": [
+    {
+      "size": 2355546,
+      "sha256": "830241d19c2e09df68e1d95368ab9885d6a812f37fb6b68d62568bedccee4d87",
+      "encoded_size": 2280004,
+      "encoded_sha256": "be8411e0f73058a2028b81cf1ebfc0174c6e8fd9e50f71d4a842b9b4fedcb75d"
+    },
+    {
+      "size": 1806678,
+      "sha256": "9f582757f9d64b799aa6ab6725c6629441a7645bf603c24c70811f284afe0326",
+      "encoded_size": 1814948,
+      "encoded_sha256": "ddca12ed9b4fa2ed9e3122a5513d5b3a14fa60af37c375a81cda671e2969e376"
+    },
+    {
+      "size": 2458423,
+      "sha256": "d4a072b427efd1807ecaad07ac13411dbed4fd7cb92c42b42fb99ae7f64f92a5",
+      "encoded_size": 2476732,
+      "encoded_sha256": "8d00d49cacdc7aa86e796cd7c7f2b08e9369e84c0b32f97060beaba567fe407d"
+    },
+    {
+      "size": 1907615,
+      "sha256": "7f6f26694b7da2891673c783f132d787c80bb9e27d12bf410032ecfc21ad4fc6",
+      "encoded_size": 1915872,
+      "encoded_sha256": "1aef2c77fda38869f735ab636acb41c09d951f691c5f29488ff082953e9af1e7"
+    },
+    {
+      "size": 2193397,
+      "sha256": "036d9fcf63c947bd128664bdb53c8f50d64a5efc12aeec1a6951614ecec348c2",
+      "encoded_size": 2198832,
+      "encoded_sha256": "8b2610d787947b770e4e09ad4606f3aa6bcb7034997d3aa203920923c0103e41"
+    },
+    {
+      "size": 2161835,
+      "sha256": "74d186b8e182a9af92e2c21b09783ea2f4126870d37f01e33179ca0063eff1d3",
+      "encoded_size": 2166588,
+      "encoded_sha256": "d8daf21d8efa535bf8605f2e28b6e8644e61d909ebe0f3d555ba9d8231cead2f"
+    },
+    {
+      "size": 2073288,
+      "sha256": "6ab8c996a7f241f1c317da00df9c330923f12f319536b8b39ed4c47ae6ddb3d6",
+      "encoded_size": 2063028,
+      "encoded_sha256": "a770eefd14a32425e1ebcb7ef01e548ac8a780048e8ea1fbc7802c1b594d2379"
+    },
+    {
+      "size": 2552947,
+      "sha256": "9fee52c65c230685db3808cae2d6803b0a4e3c98f6287b4be9e6cd242b1ad646",
+      "encoded_size": 2569204,
+      "encoded_sha256": "9a9d8e246764fdf0f0b0d1c844f838873cdba3ec2335ad059c224225483fccdb"
+    },
+    {
+      "size": 1512894,
+      "sha256": "a52a16329830ecc8716cb8769ba38b7c4f05ff1abbd3fba847cd2331a1ee0db5",
+      "encoded_size": 1415100,
+      "encoded_sha256": "058e8d7a0a4885fe9a39847c5c6b1f716ee6e4e7282c8c58de3092aa0ecb33e8"
+    }
+  ]
+}
