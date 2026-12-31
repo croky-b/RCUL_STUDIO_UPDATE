@@ -104,13 +104,16 @@ Do not disconnect the board during erasing, programming or verification. RCUL St
 
 Each complete package provides a starting version. There is no need to completely reinstall the board to upgrade to a more recent version.
 
+> **Important — standard update: do not press BOOT or RESET and leave the “Board already in BOOT mode” checkbox UNCHECKED.** Manual BOOT is reserved for first-time installations that require it or for troubleshooting when automatic reset fails.
+
 Once the board has been initialised:
 
 1. In RCUL Studio Cartes, open **Mises à jour → Vérifier sur GitHub** (Updates → Check on GitHub).
 2. Select the desired board, model and version from the catalogue. For a version published in the test channel, enable the display of test versions.
 3. Download the corresponding update package.
 4. Use **Mettre à jour une carte** (Update a board), not complete reinstallation.
-5. Back up the configuration and follow the programming instructions.
+5. Connect the board via USB, let it start normally, then back up the configuration.
+6. **Check that the “Board already in BOOT mode” checkbox is unchecked**, select and confirm the USB port, then start the update. Cartes attempts to enter programming mode automatically.
 
 ### Programming mode — rule for all boards
 
@@ -121,7 +124,7 @@ In **Update a board** (Mettre à jour une carte), the **“Board already in BOOT
 | **Unchecked (default)** | Board running normally: Cartes attempts to enter programming mode automatically. |
 | **Checked** | Board already placed manually in BOOT mode: Cartes connects to the bootloader without a prior reset. |
 
-For a standard update, connect the board via USB, let it start normally, leave the checkbox unchecked, select the appropriate port and confirm the package before starting the update.
+Never tick this checkbox simply because you are installing firmware: it confirms that the board is **already** in manual BOOT mode and disables the automatic reset attempt.
 
 For the **BURC**, automatic entry works with the CH340 interface: there is no need to press BOOT or RESET or remove the screen from its TX16S mount. Automatic entry depends on the hardware; if it fails, follow the board-specific manual BOOT procedure, then tick the checkbox.
 
